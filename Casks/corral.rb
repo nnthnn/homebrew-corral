@@ -1,6 +1,6 @@
 cask "corral" do
-  version "0.10.0"
-  sha256 "f51823d8c8b25071a3e029657772343e27078066725f31a30141dae260ce6c25"
+  version "0.11.0"
+  sha256 "c47dd64015336d40d564ed4e473cb026bf2e1f2a9c005e6f5b5669b04c27d02e"
 
   url "https://github.com/nnthnn/corral/releases/download/v#{version}/Corral_#{version}_aarch64.dmg"
   name "Corral"
